@@ -18,11 +18,10 @@ sessions:
 kamas_combats: 0
 kamas_combats_inconnus: true
 notes: 'Relevé du 30 novembre 2026 : ressources des cinq Tofus issues de l’export Atlas ; 469 Éklâmes inférieures
-  communiquées séparément. Prix des Éklâmes non fourni : elles sont comptées en quantité mais exclues de la valorisation
-  et des indicateurs, en attente de leur prix. Sachets de Haricots valorisés fermés. Kamas de combat, équipements
-  et contenu éventuel des sachets non relevés et non inclus. Les stocks de Patte d’Arakne et Patte d’Arakne Magique
-  sont identiques au relevé précédent de la Campagne d’Amakna et exclus par précaution ; à confirmer si ces ressources
-  ont aussi été obtenues ici. Prospection de la team reprise des réglages courants, à confirmer.'
+  communiquées séparément et valorisées à 70 K l’unité. Sachets de Haricots valorisés fermés. Kamas de combat, équipements
+  et contenu éventuel des sachets non relevés et non inclus. Les ressources d’Arakne figurant dans l’export sont
+  un ancien reliquat : aucune n’a été obtenue dans cette zone et elles sont exclues du butin. Prospection de la
+  team reprise des réglages courants, à confirmer.'
 drops:
 - ressource: Plume de Tofu
   monstres: Tofu
@@ -106,5 +105,4 @@ drops:
   monstres: Tous les monstres — taux variable de 1 à 4 %, non influencé par la prospection
   taux_base: 2.5
   quantite: 469
-  prix: 0
-  prix_manquant: true
+  prix: 70
