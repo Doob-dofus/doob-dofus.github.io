@@ -1,0 +1,110 @@
+nom: Champ des Ingalsse
+region: Amakna
+niveau: 20-50
+statut: mesuree
+rapport: 7
+anomalie: 4
+monstres:
+- Tofu
+- Tofu Noir
+- Tofoune
+- Tofukaz
+- Tofu Mutant
+date_prix: '2026-11-30'
+combats: 100
+monstres_combattus: 550
+sessions:
+- 37.81666666666667
+kamas_combats: 0
+kamas_combats_inconnus: true
+notes: 'Relevé du 30 novembre 2026 : ressources des cinq Tofus issues de l’export Atlas ; 469 Éklâmes inférieures
+  communiquées séparément. Prix des Éklâmes non fourni : elles sont comptées en quantité mais exclues de la valorisation
+  et des indicateurs, en attente de leur prix. Sachets de Haricots valorisés fermés. Kamas de combat, équipements
+  et contenu éventuel des sachets non relevés et non inclus. Les stocks de Patte d’Arakne et Patte d’Arakne Magique
+  sont identiques au relevé précédent de la Campagne d’Amakna et exclus par précaution ; à confirmer si ces ressources
+  ont aussi été obtenues ici. Prospection de la team reprise des réglages courants, à confirmer.'
+drops:
+- ressource: Plume de Tofu
+  monstres: Tofu
+  taux_base: 51
+  quantite: 792
+  prix: 211
+  ventes_30j: 8335
+- ressource: Cocon de Ver à Soie
+  monstres: Tofu
+  taux_base: 8.44
+  quantite: 195
+  prix: 2815
+  ventes_30j: 2054
+- ressource: Œil de Tofu Noir
+  monstres: Tofu Noir
+  taux_base: 51
+  quantite: 902
+  prix: 135
+  ventes_30j: 13044
+- ressource: Tissu Sombre
+  monstres: Tofu Noir
+  taux_base: 8.44
+  quantite: 121
+  prix: 297
+  ventes_30j: 1335
+- ressource: Œuf de Tofu
+  monstres: Tofoune
+  taux_base: 51
+  quantite: 882
+  prix: 151
+  ventes_30j: 15663
+- ressource: Duvet de Tofoune
+  monstres: Tofoune
+  taux_base: 8.44
+  quantite: 111
+  prix: 67
+  ventes_30j: 963
+- ressource: Patte de Tofukaz
+  monstres: Tofukaz
+  taux_base: 51
+  quantite: 901
+  prix: 288
+  ventes_30j: 15640
+- ressource: Estomac de Tofukaz
+  monstres: Tofukaz
+  taux_base: 8.44
+  quantite: 223
+  prix: 554
+  ventes_30j: 1409
+- ressource: Dent de Tofu Mutant
+  monstres: Tofu Mutant
+  taux_base: 51
+  quantite: 835
+  prix: 138
+  ventes_30j: 9194
+- ressource: Œuf Pourri
+  monstres: Tofu Mutant
+  taux_base: 8.44
+  quantite: 186
+  prix: 108
+  ventes_30j: 4507
+- ressource: Sachet de Haricots
+  monstres: Tofu, Tofu Noir, Tofoune, Tofukaz, Tofu Mutant
+  taux_base: 1
+  quantite: 97
+  prix: 198
+  ventes_30j: 27523
+- ressource: Viande Faisandée
+  monstres: Tofu — métier de chasseur
+  taux_base: 51
+  quantite: 799
+  prix: 39
+  ventes_30j: 222095
+- ressource: Viande Minérale
+  monstres: Tofu Noir, Tofoune, Tofukaz, Tofu Mutant — métier de chasseur
+  taux_base: 51
+  quantite: 3515
+  prix: 28
+  ventes_30j: 189011
+- ressource: Éklâme inférieure
+  monstres: Tous les monstres — taux variable de 1 à 4 %, non influencé par la prospection
+  taux_base: 2.5
+  quantite: 469
+  prix: 0
+  prix_manquant: true
